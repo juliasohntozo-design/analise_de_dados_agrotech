@@ -16,10 +16,8 @@ O objetivo deste projeto foi executar um processo completo de **auditoria e sane
 * **Parte 3 — Catálogo de 10 KPIs:** Indicadores de disponibilidade, volume físico, potencial financeiro, concentração por fornecedor e distribuição geográfica.
 
 ### Integrantes do Grupo
-* `[Nome do Integrante 1]`
-* `[Nome do Integrante 2]`
-* `[Nome do Integrante 3]`
-* `[Nome do Integrante 4]`
+* `Julia Sohn`
+* `Paola Matos`
 
 ---
 
