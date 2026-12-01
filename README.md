@@ -28,7 +28,7 @@ O objetivo deste projeto foi executar um processo completo de **auditoria e sane
 * Cliente SQL de sua preferência (**MySQL Workbench**, **DBeaver**, **VS Code** ou terminal CLI)
 
 ### Passo a Passo de Execução
-1. Clone este repositório ou baixe o arquivo SQL único (`AgroTech_Integrantes.sql`) localizado na raiz do projeto.
+1. Clone este repositório ou baixe o arquivo SQL único (`agrotech_db.sql`) localizado na raiz do projeto.
 2. Abra o arquivo `.sql` no seu cliente MySQL em um ambiente onde o banco `agropecuaria_db` ainda não exista.
 3. Execute o script completo sequencialmente (do início ao fim). O código executará automaticamente:
    * Criação do banco de dados `agropecuaria_db` e da tabela `tb_vendas_agro`;
